@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "netherite_fragment",
+  "ingredients": [
+    "minecraft:netherite_scrap"
+  ],
+  "result": {
+    "count": 4,
+    "id": "dio_extended_resources:netherite_fragment"
+  }
+}

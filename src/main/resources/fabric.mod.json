@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "dio_extended_resources",
+	"version": "${version}",
+	"name": "Dio's Extended Resources",
+	"description": "Extended the capability of vanilla resources.",
+	"authors": [
+		"AlasDiablo",
+		"Safyrus"
+	],
+	"contact": {
+		"homepage": "https://github.com/AlasDiablo/Extended-Resources-Fabric",
+		"sources": "https://github.com/AlasDiablo/Extended-Resources-Fabric"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/dio_extended_resources/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fr.alasdiablo.mods.resources.ExtendedResources"
+		],
+		"fabric-datagen": [
+			"fr.alasdiablo.mods.resources.ExtendedResourcesDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"dio_lib": ">=10.0.0"
+	}
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "count": 9,
+    "id": "dio_extended_resources:lapis_nugget"
+  }
+}
